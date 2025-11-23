@@ -1,0 +1,11 @@
+#ignore all mp4 files
+*.mp4
+
+# ignore the virtual environment folder
+venv
+
+#ignore the downloaded model
+yolov8m.pt
+
+#ignore all png files
+*.png
